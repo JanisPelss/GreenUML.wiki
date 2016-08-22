@@ -1,3 +1,4 @@
-sftp://student@test.odo.lv/home/ftp/temp/student
-http://test.odo.lv/ftp/temp/student/Folder
+sftp://test.odo.lv/home/ftp/temp/student
+
+http://test.odo.lv/ftp/temp/student/GreenUpdateSite
 
