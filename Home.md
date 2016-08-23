@@ -12,4 +12,3 @@ Eclipse installation location: http://test.odo.lv/ftp/temp/student/GreenUpdateSi
 
 #### Other stuff
 * Update help so that it looks like https://www.clear.rice.edu/comp310/Eclipse/GreenUML/
-* Update version numbers in all XMLs, ... (resulting JARs must be named with correct versions).
